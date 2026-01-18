@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Change Background Example with Random!</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script> 
+</head>
+
+<body onload="start();">
+    
+<script>
+
+var count = new Number();
+var count = 100;
+
+function getRndInteger(min, max) {
+    return Math.floor(Math.random() * (max - min + 1) ) + min;
+}
+
+
+function start(){
+
+var r = getRndInteger(0, 255);
+var g = getRndInteger(0, 255);
+var b = getRndInteger(0, 255);
+
+document.body.style.backgroundColor="rgb(" + r + "," + g + "," + b + ")";
+
+if (count > 0){
+  count = count - 1;
+  
+  tempo.innerHTML = count + " segundos.";
+  setTimeout('start();',1000);
+}
+
+}
+
+</script>
+
+<div class="alert alert-info">
+    <center><strong>Tempo: </strong> <div id="tempo"></div></center>
+</div>
+
+</body>
+</html>

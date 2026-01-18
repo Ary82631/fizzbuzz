@@ -1,0 +1,156 @@
+    * {
+      font-family: cursive;
+
+    }
+  
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f4f4;
+      padding: 40px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    #number {
+      font-size: 80px;
+      margin: 30px 0;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      cursor: pointer;
+      border-radius: 10px;
+      border: none;
+      background-color: burlywood;
+    }
+
+    #feedback {
+      margin-top: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    #score {
+      margin-top: 15px;
+      font-size: 18px;
+    }
+
+    #game, #home {
+      display: flex; 
+      align-content: left; 
+      margin-top: -40px; 
+      margin-left: -35px;
+    }
+
+    #game:hover {
+      transform: scale(1.1);
+      transition: transform 0.3s;
+      transform: rotate(360deg);
+    }
+
+    #home:hover {
+      transform: scale(1.1);
+      transition: transform 0.3s;
+      transform: rotate(-360deg);
+    }
+
+    #livro {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      cursor: pointer;
+      z-index: 1000;
+    }
+
+    #livro img {
+      width: 50px;
+      height: 50px;
+      margin-top: -15px;
+      margin-right: -10px;
+    }
+
+    #livro:hover {
+      transform: scale(1.2);
+      transition: transform 0.3s;
+    }
+
+    #instrucoes {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    #instrucoes.ativo {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    #instrucoes div {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 500px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      animation: slideIn 0.3s ease;
+    }
+
+    @keyframes slideIn {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    #instrucoes h1 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    #instrucoes h2 {
+      color: #666;
+      font-size: 20px;
+    }
+
+    #instrucoes p {
+      text-align: left;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    button:hover {
+      background-color: rgba(205, 134, 63, 0.83);
+      transform: scale(1.06);
+      transition: transform 0.2s;
+    }
+
+    textarea {
+      resize: horizontal;
+      font-family: inherit;
+      font-size: 14px;
+      border-radius: 4px;
+    }

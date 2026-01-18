@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizzbuzz Game</title>
+    <link rel="shortcut icon" href="icones/festa.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <a href="index.html"><img id="game" src="img/confete.png" alt="emoji_festa" width="50" height="50"></a>
+
+    <div id="livro">
+      <img src="img/ponto-de-interrogacao.png" alt="">
+    </div>
+
+    <div id="instrucoes">
+      <div>
+        <h1>FizzBuzz Game</h1>
+        <p>É gerado um número de 1 a 100, aleatoriamente.</p>
+        <p>O objetivo do jogo é escolher a opção correta antes que o tempo acabe.</p> 
+        <p>Se o número for divisível por 3, carrega Fizz. Se for divisível por 5, carrega Buzz. Se for divisível pelos dois, carrega FizzBuzz. Se não for divisível por nenhum, carrega Número.</p>
+        <p>A tua pontuação vai aumentando a cada resposta certa que dás, mas não diminui com respostas erradas.</p>
+        <p>Boa sorte e diverte-te!</p>
+      </div>
+    </div>
+
+  <div id="number">?</div>
+
+  <div class="buttons">
+    <button onclick="checkAnswer('fizz')">Fizz 🎈</button>
+    <button onclick="checkAnswer('buzz')">Buzz 🎊</button>
+    <button onclick="checkAnswer('fizzbuzz')">FizzBuzz 🎉</button>
+    <button onclick="checkAnswer('number')">Número 🔢</button>
+  </div>
+
+  <div id="feedback"></div>
+  <div id="score">Pontuação: 0</div>
+  
+  <script src="script/jogo.js"></script>
+  <script src="script/instrucoes.js"></script>
+</body>
+</html>

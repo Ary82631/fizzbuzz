@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizzbuzz</title>
+    <link rel="shortcut icon" href="icones/confete.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <a href="fizzbuzz_game.html"><img id="home" src="img/festa (1).png" alt="emoji_festa" width="50" height="50"></a>
+
+    <div id="livro">
+      <img src="img/ponto-de-interrogacao.png" alt="">
+    </div>
+
+    <div id="instrucoes">
+      <div>
+        <h1>Fizzbuzz</h1>
+        <h2>O que é o FizzBuzz?</h2>
+        <p>O FizzBuzz é um exercício clássico de programação e um jogo infantil que envolve contar, substituindo múltiplos de 3 por "Fizz", múltiplos de 5 por "Buzz", e múltiplos de ambos por "FizzBuzz". Caso não se verifique nenhum dos casos, o número é mantido.</p>
+
+        <h2>Como funciona este Fizzbuzz?</h2>
+        <p>A cada caso, Fizz, Buzz ou Fizzbuzz, são apresentadas as cores azul, verde e amarela, respetivamente. Se o número não for múltiplo de 3 nem de 5, o mesmo é devolvido com a cor preta.</p>
+      </div>
+    </div>
+
+      <h1>FizzBuzz</h1>
+
+  <div class="container">
+    <label for="numbers">Insere 10 números:</label>
+
+    <textarea 
+      id="numbers" 
+      placeholder="Ex: 3, 5, 15, 8, 9, 10, 7, 6, 30, 2"
+      rows="1"
+      cols="30"
+    ></textarea>
+
+    <p class="nota">
+      Nota: Os valores devem ser inseridos separados por vírgulas.
+    </p>
+
+    <button onclick="analisar()">Analisar</button>
+    <br>
+
+    <div id="resultados" style="text-align: center;"></div>
+  </div>
+
+    <script src="script/index.js"></script>
+    <script src="script/instrucoes.js"></script>
+</body>
+</html>
